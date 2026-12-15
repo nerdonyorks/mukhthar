@@ -1,0 +1,662 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Responsive support for PC, Tablet and iPhone -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Al Mukhthar Gents Tailoring in Al Buraimi, Oman. Premium fabrics, custom Omani dress stitching, perfumes, Oud and traditional accessories.">
+
+    <meta name="theme-color" content="#183D2B">
+
+    <title>Al Mukhthar Gents Tailoring | Al Buraimi, Oman</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+      .coming-soon-card { position: relative; overflow: hidden; cursor: default; }
+      .coming-soon-card::after { content: "COMING SOON"; position: absolute; inset: 0; z-index: 2;
+        display: flex; align-items: center; justify-content: center; background: rgba(24,61,43,.82);
+        color: #f2e6d0; font: 600 16px "Poppins",sans-serif; letter-spacing: 2px;
+        opacity: 0; transition: opacity .3s ease; }
+      .coming-soon-card:hover::after, .coming-soon-card:focus-within::after { opacity: 1; }
+      @media (hover: none), (max-width: 767px) { .coming-soon-card::after { opacity: 1; font-size: 13px; } }
+
+      
+    </style>
+
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="container header-container">
+
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+
+                <img src="images/logo.png"
+                    alt="Al Mukhthar Gents Tailoring Logo"
+                    class="logo-image">
+
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="navbar">
+
+                <a href="index.html" class="active">
+                    Home
+                </a>
+
+                <a href="products.html">
+                    Products
+                </a>
+
+                <a href="#tailoring">
+                    Tailoring
+                </a>
+
+                <a href="#about">
+                    About
+                </a>
+
+                <a href="#contact">
+                    Contact
+                </a>
+
+            </nav>
+
+            <!-- WhatsApp Button -->
+            <a href="https://wa.me/96896015082"
+                class="whatsapp-btn"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                WhatsApp
+
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+
+                ☰
+
+            </button>
+
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav class="mobile-navbar" id="mobileNavbar">
+
+            <a href="index.html">Home</a>
+
+            <a href="products.html">Products</a>
+
+            <a href="#tailoring">Tailoring</a>
+
+            <a href="#about">About</a>
+
+            <a href="#contact">Contact</a>
+
+            <a href="https://wa.me/96896015082"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                WhatsApp
+
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+        <!-- ================= HERO SECTION ================= -->
+
+        <section class="hero">
+
+            <!-- Hero Banner: responsive zoom with horizontal swipe on narrow screens -->
+            <div class="hero-banner-scroll" aria-label="Hero banner image. Swipe horizontally on mobile to view the full banner.">
+                <img
+                    src="images/hero-banner.png"
+                    alt="Al Mukhthar Gents Tailoring - Tradition Meets Elegance"
+                    class="hero-banner-image"
+                >
+            </div>
+
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <span class="hero-subtitle">
+                        Tradition Meets Elegance
+                    </span>
+
+                    <h1>
+                        المختار الجديد
+                    </h1>
+
+                    <p>
+                        Premium Fabrics • Custom Tailoring
+                        • Traditional Accessories
+                    </p>
+
+                    <a href="products.html"
+                        class="primary-btn">
+
+                        Explore Our Collection →
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CATEGORIES ================= -->
+
+        
+<
+<section class="categories section-padding">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-subtitle">Explore Our Collection</span>
+            <h2>Shop By Category</h2>
+        </div>
+
+        <div class="category-grid">
+
+            <!-- Fabrics: Available -->
+            <a href="products.html?category=fabrics"
+               class="category-card">
+
+                <img src="images/fabric.png"
+                     alt="Premium Omani white fabrics"
+                     loading="lazy">
+
+                <h3>Premium Omani Fabrics</h3>
+                <span>Shop Now →</span>
+            </a>
+
+            <!-- Perfumes: Coming Soon -->
+            <div class="category-card coming-soon-card">
+                <img src="images/perfume.png"
+                     alt="Luxury perfumes and Oud"
+                     loading="lazy">
+
+                <h3>Perfumes & Oud</h3>
+                <span>Coming Soon</span>
+            </div>
+
+            <!-- Kumma: Coming Soon -->
+            <div class="category-card coming-soon-card">
+                <img src="images/cap.png"
+                     alt="Traditional Omani Kumma"
+                     loading="lazy">
+
+                <h3>Omani Kumma</h3>
+                <span>Coming Soon</span>
+            </div>
+
+            <!-- Keffiyeh: Coming Soon -->
+            <div class="category-card coming-soon-card">
+                <img src="images/keffiyeh.png"
+                     alt="Traditional Keffiyeh"
+                     loading="lazy">
+
+                <h3>Keffiyeh</h3>
+                <span>Coming Soon</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+        <!-- ================= CUSTOM TAILORING ================= -->
+
+        <section class="tailoring section-padding"
+            id="tailoring">
+
+            <div class="container tailoring-container">
+
+                <div class="tailoring-content">
+
+                    <span class="section-subtitle">
+                        Crafted With Precision
+                    </span>
+
+                    <h2>Custom Tailoring</h2>
+
+                    <p class="tailoring-highlight">
+                        Your Style. Your Fabric.
+                        Our Craftsmanship.
+                    </p>
+
+                    <p>
+                        Choose your favourite fabric
+                        and let our expert tailors create
+                        your perfect traditional Omani dress.
+                    </p>
+
+                    <a href="https://wa.me/96896015082?text=Hello%20Al%20Mukhthar%20Gents%20Tailoring%2C%20I%20am%20interested%20in%20custom%20stitching."
+                        class="primary-btn"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        Get a Quote →
+
+                    </a>
+
+                </div>
+
+                <div class="tailoring-image">
+
+                    <img src="images/tailoring.png"
+                        alt="Custom Omani dress stitching service"
+                        loading="lazy">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FEATURED PRODUCTS ================= -->
+
+        <section class="featured section-padding">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-subtitle">
+                        Our Best Selection
+                    </span>
+
+                    <h2>Featured Products</h2>
+
+                </div>
+
+                <div class="featured-grid">
+
+                    <!-- Featured Fabric -->
+                    <div class="featured-card">
+
+                        <img src="images/fabric.png"
+                            alt="Premium Omani fabric"
+                            loading="lazy">
+
+                        <div class="featured-content">
+
+                            <h3>Premium Omani Fabrics</h3>
+
+                            <p>
+                                Discover elegant fabrics
+                                for traditional dresses.
+                            </p>
+
+                            <a href="products.html?category=fabrics">
+                                Shop Fabrics →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Featured Perfume -->
+                    <div class="featured-card coming-soon-card" tabindex="0">
+
+                        <img src="images/perfume.png"
+                            alt="Luxury Oud perfume"
+                            loading="lazy">
+
+                        <div class="featured-content">
+
+                            <h3>Luxury Perfumes & Oud</h3>
+
+                            <p>
+                                Experience the fragrance
+                                of Omani tradition.
+                            </p>
+
+                            <a href="products.html?category=perfumes">
+                                Shop Perfumes →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TRADITIONAL ACCESSORIES ================= -->
+
+        <section class="traditional section-padding">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-subtitle">
+                        Traditional Elegance
+                    </span>
+
+                    <h2>Omani Traditional Accessories</h2>
+
+                </div>
+
+                <div class="traditional-grid">
+
+                    <!-- Kumma -->
+                    <div class="traditional-card coming-soon-card" id="kumma" tabindex="0">
+
+                        <img src="images/cap.png"
+                            alt="Omani embroidered Kumma cap"
+                            loading="lazy">
+
+                        <h3>Omani Kumma</h3>
+
+                        <p>
+                            Beautifully embroidered
+                            traditional Omani caps.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Keffiyeh -->
+                    <div class="traditional-card coming-soon-card" id="keffiyeh" tabindex="0">
+
+                        <img src="images/keffiyeh.png"
+                            alt="Traditional Keffiyeh scarf"
+                            loading="lazy">
+
+                        <h3>Keffiyeh</h3>
+
+                        <p>
+                            Traditional scarves
+                            for elegant styling.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about section-padding" id="about">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-subtitle">OUR STORY</span>
+            <h2>About Al Mukhthar</h2>
+            <p class="about-arabic" dir="rtl">المختار الجديد</p>
+        </div>
+
+        <div class="about-container">
+
+            <!-- Founder Profile Image -->
+            <div class="founder-image">
+                <img
+                    src="images/founder-profile.png"
+                    alt="Alla Al QuYoodhi - Founder of Al Mukhthar"
+                    loading="lazy"
+                >
+            </div>
+
+            <!-- Founder Details -->
+            <div class="founder-content">
+
+                <span class="founder-label">MEET OUR FOUNDER</span>
+
+                <h3>ALLA AL QUYOODHI</h3>
+
+                <h4>Founder & Owner</h4>
+
+                <p class="founder-description">
+                    Al Mukhthar Al Jadeed is dedicated to bringing
+                    together traditional Omani craftsmanship and
+                    modern elegance. With a passion for quality
+                    tailoring and authentic traditional fashion,
+                    our mission is to provide premium fabrics,
+                    exceptional stitching and a refined shopping
+                    experience for every customer.
+                </p>
+
+                <!-- Contact Information -->
+                <div class="founder-contact">
+
+                    <a href="tel:+96892433400">
+                        <span class="contact-icon">☎</span>
+                        <span>
+                            <small>Phone Number</small>
+                            <strong>+968 92433400</strong>
+                        </span>
+                    </a>
+
+                    <a href="mailto:almakhtaraljadeed@gmail.com">
+                        <span class="contact-icon">✉</span>
+                        <span>
+                            <small>Email Address</small>
+                            <strong>almakhtaraljadeed@gmail.com</strong>
+                        </span>
+                    </a>
+
+                    <a
+                        href="https://wa.me/96892433400"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <span class="contact-icon">◉</span>
+                        <span>
+                            <small>WhatsApp</small>
+                            <strong>Chat With Us</strong>
+                        </span>
+                    </a>
+
+                </div>
+
+                <div class="company-name">
+                    <span>OUR COMPANY</span>
+                    <h4 dir="rtl">المختار الجديد</h4>
+                    <p>Tradition Meets Elegance</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        <!-- ================= CONTACT SECTION ================= -->
+
+        <section class="contact section-padding"
+            id="contact">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-subtitle">
+                        Visit Our Shop
+                    </span>
+
+                    <h2>Contact Us</h2>
+
+                </div>
+
+                <div class="contact-info">
+
+                    <h3>
+                        Al Mukhthar Gents Tailoring
+                    </h3>
+
+                    <p>
+                        <strong>Phone:</strong>
+                        +968 9601 5082
+                    </p>
+
+                    <p>
+                        <strong>Location:</strong>
+                        6QWH+F75, Al Buraimi, Oman
+                    </p>
+
+                    <p>
+                        <strong>Business:</strong>
+                        Men's Tailoring & Traditional Goods
+                    </p>
+
+                    <a href="https://maps.app.goo.gl/SQKFgJ38Jk2JUWTn9"
+                        class="primary-btn"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        Get Directions →
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <!-- Brand -->
+            <div class="footer-brand">
+
+                <img src="images/logo.png"
+                    alt="Al Mukhthar Gents Tailoring Logo"
+                    class="footer-logo"
+                    loading="lazy">
+
+                <p>
+                    Bringing Omani tradition
+                    to modern elegance.
+                </p>
+
+            </div>
+
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="products.html">Products</a>
+
+                <a href="#tailoring">Tailoring</a>
+
+                <a href="#about">About</a>
+
+                <a href="#contact">Contact</a>
+
+            </div>
+
+
+            <!-- Contact -->
+            <div class="footer-contact">
+
+                <h3>Contact Us</h3>
+
+                <p>Al Buraimi, Oman</p>
+
+                <a href="tel:+96896015082">
+                    +968 9601 5082
+                </a>
+
+                <a href="https://wa.me/96896015082"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    Chat on WhatsApp
+
+                </a>
+
+                <a href="https://maps.app.goo.gl/SQKFgJ38Jk2JUWTn9"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    Google Maps
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Copyright -->
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Al Mukhthar Gents Tailoring.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

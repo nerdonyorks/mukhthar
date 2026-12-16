@@ -89,14 +89,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (!slideA || !slideB) return;
 
-    // Maximum 5 fabric images
-    const images = [
-    "images/fabric1.png",
-    "images/fabric2.png",
-    "images/fabric3.png",
-    "images/fabric4.png",
-    "images/fabric5.png",
-    "images/fabric6.png"
+    // Maximum 6 fabric images
+// Wholesale fabric slideshow images
+const imageVersion = "2";
+
+const images = [
+    "images/fabric1.png?v=" + imageVersion,
+    "images/fabric2.png?v=" + imageVersion,
+    "images/fabric3.png?v=" + imageVersion,
+    "images/fabric4.png?v=" + imageVersion,
+    "images/fabric5.png?v=" + imageVersion,
+    "images/fabric6.png?v=" + imageVersion
 ];
 
     // Preload images

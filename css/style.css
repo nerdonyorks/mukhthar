@@ -1418,3 +1418,221 @@ button {
         width: 100% !important;
     }
 }
+
+
+/* =========================================
+   WHOLESALE FABRIC SHOWCASE
+========================================= */
+
+.wholesale {
+    background: var(--primary-dark);
+    color: var(--white);
+    overflow: hidden;
+}
+
+.wholesale-container {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: clamp(30px, 5vw, 65px);
+}
+
+.wholesale-image-wrap {
+    position: relative;
+    min-height: 390px;
+    border-radius: 14px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #315640, #10291d);
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.22);
+}
+
+.wholesale-image {
+    width: 100%;
+    height: 100%;
+    min-height: 390px;
+    object-fit: cover;
+    display: block;
+}
+
+.wholesale-image-label {
+    position: absolute;
+    left: 18px;
+    bottom: 18px;
+    padding: 9px 14px;
+    background: rgba(16, 41, 29, 0.88);
+    color: var(--gold-light);
+    border: 1px solid rgba(224, 196, 122, 0.45);
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+}
+
+.wholesale-content {
+    max-width: 540px;
+    padding: 15px 0;
+}
+
+.wholesale-content .section-subtitle {
+    color: var(--gold-light);
+}
+
+.wholesale-content h2 {
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.2;
+    margin: 12px 0 18px;
+}
+
+.wholesale-content > p {
+    color: #d4d8d1;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.wholesale-content .wholesale-highlight {
+    color: var(--gold-light);
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.wholesale-points {
+    display: grid;
+    gap: 12px;
+    margin: 24px 0 28px;
+    color: #f4ead9;
+    font-size: 13px;
+}
+
+.wholesale-points > div {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.wholesale-check {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 23px;
+    height: 23px;
+    flex: 0 0 23px;
+    border-radius: 50%;
+    background: rgba(198, 160, 75, 0.16);
+    color: var(--gold-light);
+    font-weight: 700;
+}
+
+.wholesale-btn {
+    background: var(--gold);
+    color: var(--primary-dark);
+}
+
+.wholesale-btn:hover {
+    background: var(--gold-light);
+}
+
+@media (max-width: 767px) {
+    .wholesale-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .wholesale-image-wrap,
+    .wholesale-image {
+        min-height: 245px;
+        height: 245px;
+    }
+
+    .wholesale-content {
+        padding: 0;
+    }
+
+    .wholesale-content h2 {
+        font-size: 32px;
+    }
+
+    .wholesale-content > p {
+        font-size: 13px;
+    }
+
+    .wholesale-points {
+        font-size: 12px;
+        gap: 10px;
+    }
+
+    .wholesale-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+
+/* =========================================
+   WHOLESALE IMAGE SLIDESHOW
+   Add up to five images in the images folder:
+   fabric.png, fabric-2.png ... fabric-5.png
+========================================= */
+.wholesale-image-wrap {
+    isolation: isolate;
+}
+
+.wholesale-slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 390px;
+    object-fit: cover;
+    opacity: 0;
+    transform: translateX(24px) scale(1.025);
+    transition: opacity 900ms ease, transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity, transform;
+}
+
+.wholesale-slide.is-active {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+}
+
+.wholesale-image-label {
+    z-index: 3;
+}
+
+@media (max-width: 767px) {
+    .wholesale-slide {
+        min-height: 245px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wholesale-slide {
+        transition: none;
+        transform: none;
+    }
+}
+.wholesale-image-wrap {
+    position: relative;
+    overflow: hidden;
+}
+
+.wholesale-slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transform: scale(1.04);
+    transition:
+        opacity 1.2s ease-in-out,
+        transform 1.8s ease-in-out;
+}
+
+.wholesale-slide.is-active {
+    opacity: 1;
+    transform: scale(1);
+}

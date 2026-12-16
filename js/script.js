@@ -95,7 +95,8 @@ document.addEventListener("DOMContentLoaded", () => {
     "images/fabric2.png",
     "images/fabric3.png",
     "images/fabric4.png",
-    "images/fabric5.png"
+    "images/fabric5.png",
+    "images/fabric6.png"
 ];
 
     // Preload images

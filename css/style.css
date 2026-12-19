@@ -1636,3 +1636,131 @@ button {
     opacity: 1;
     transform: scale(1);
 }
+
+/* Contact Section */
+.contact {
+    background-color: #f8f0e3;
+    padding: 70px 20px;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-subtitle {
+    color: #c6a04b;
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.section-header h2 {
+    color: #183d2b;
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-top: 15px;
+}
+
+.contact-card {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 40px 35px;
+    background: #ffffff;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+}
+
+.contact-card h3 {
+    color: #183d2b;
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.contact-info p {
+    color: #666;
+    margin: 15px 0;
+    font-size: 15px;
+}
+
+.contact-info strong {
+    color: #555;
+}
+
+/* Branch Locations */
+.branch-section {
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid #eee5d5;
+}
+
+.branch-section h4 {
+    color: #183d2b;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.branch-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.branch-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-align: left;
+    background: #f8f0e3;
+    padding: 20px 15px;
+    border-radius: 10px;
+    border: 1px solid #eee2c9;
+}
+
+.branch-icon {
+    color: #c6a04b;
+    font-size: 23px;
+}
+
+.branch-label {
+    color: #c6a04b;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.branch-item h5 {
+    color: #183d2b;
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .contact {
+        padding: 50px 15px;
+    }
+
+    .contact-card {
+        padding: 30px 18px;
+    }
+
+    .contact-card h3 {
+        font-size: 22px;
+    }
+
+    .section-header h2 {
+        font-size: 30px;
+    }
+
+    .branch-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .branch-item {
+        padding: 18px;
+    }
+}
